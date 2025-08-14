@@ -1,0 +1,14 @@
+<div class="order-container">
+  <h3>Order Details</h3>
+  <p><strong>Name:</strong> {{ Name }}</p>
+  <hr>
+
+  <div *ngFor="let item of items; let i = index">
+    <app-item [item]="item" (delete)="deleteItem(i)"></app-item>
+  </div>
+
+  <hr>
+  <strong>Total Items:</strong> {{ totalItems }}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Total Price:</strong> ₹{{ totalPrice }}
+
+</div>
